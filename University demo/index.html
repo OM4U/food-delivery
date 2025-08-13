@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="closemenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">COURSE</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showmenu()"></i>
+
+        </nav>
+        <div class="text-box">
+            <h1>World's Biggest University</h1>
+            <p>This is a peragraph text and this is write using p tag in html This is a peragraph text and this is write using p tag in html <br>This is a peragraph text and this is write using p tag in html </p>
+            <a href="" class="hero-btn">visit us to know more</a>
+        </div>
+
+
+    </section>
+    
+    <!----- Course ----->
+    <section class="Course">
+        <h1>Courses we offer</h1>
+        <p>These are the tranding courses we are offering</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>The Intermediate course is offerd by the world biggest university with the world's best fsculity</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>The Intermediate course is offerd by the world biggest university with the world's best fsculity</p>
+            </div>
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>The Intermediate course is offerd by the world biggest university with the world's best fsculity</p>
+            </div>
+        </div>
+
+    </section>
+<!-- CAMPUS -->
+
+
+    <section class="campus">
+        <h1>Our Global Campus</h1>
+        <p>This is our global campus. That is also your home for some years </p>
+
+        <div class="row">
+            <div class="campus-col">
+                <img src="images/london.png" >
+                <div class="layer">
+                    <h3>LONDON</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="images/newyork.png" >
+                <div class="layer">
+                    <h3>NEW YORK</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="images/washington.png" >
+                <div class="layer">
+                    <h3>WASHINGTON</h3>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+<!-- Facilities -->
+
+<section class="facilities">
+    <h1>OUR FACILITIES</h1>
+    <p>These are the Facilities of our Uviversity </p>
+    <div class="row">
+        <div class="facilities-col">
+            <img src="images/library.png" alt="">
+            <h3>World class library</h3>
+            <p>there is a world class library. that is a sea of Knowledge</p>
+        </div>
+        <div class="facilities-col">
+            <img src="images/basketball.png" alt="">
+            <h3>World best Game basketball</h3>
+            <p>there is a world class library. that is a sea of Knowledge</p>
+        </div>
+        <div class="facilities-col">
+            <img src="images/cafeteria.png" alt="">
+            <h3>The enrgy point cafeteria</h3>
+            <p>there is a world class library. that is a sea of Knowledge</p>
+        </div>
+    </div>
+
+
+</section>
+<!-- Testimonials -->
+
+<section class="testimonials">
+    <h1>What Our Student Says</h1>
+    <p>What students says about the worls best University</p>
+    <div class="row">
+        <div class="testimonials-col">
+            <img src="images/user1.jpg" alt="">
+            <div>
+                <p>This is the best university in the world because they provides the best facilities to students</p>
+                <h3>Christin MAccly</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half"></i>
+            </div>
+        </div>
+        <div class="testimonials-col">
+            <img src="images/user2.jpg" alt="">
+            <div>
+                <p>This is the best university in the world because they provides the best facilities to students</p>
+                <h3>Smastiyan Carly</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+    <h1>Enroll for our various courses anywhere from the world</h1>
+    <a href="" class="hero-btn">Contact Us</a>
+</section>
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>This is the sample text please ignore it. this is not proper text this is a demo</p>
+    <div class="icon">
+        <i class="fab fa-facebook-square"></i>
+        <i class="fab fa-twitter-square"></i>
+        <i class="fab fa-instagram"></i>
+    </div>
+    
+</section>
+
+
+<!----- Java Script ----->
+<Script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showmenu(){
+        navLinks.style.right = "0";
+    }
+    function closemenu(){
+        navLinks.style.right = "-200px";
+    }
+</Script>
+
+
+</body>
+</html>
